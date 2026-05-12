@@ -1,0 +1,11 @@
+body{
+    color: blue;
+    font: 300;
+    background-color: orange;
+    background-image:url(./plant.jpg)
+    
+    ;
+}
+p{
+    color: red;
+}
